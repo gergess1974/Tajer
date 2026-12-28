@@ -1,7 +1,7 @@
 /* تاجر — عامل الخدمة (يعمل بلا إنترنت بعد أول فتحة)
    كل كاشات تطبيق تاجر تبدأ بـ tajer-v… فقط،
    ولا يُمس أي كاش يخص تطبيقاً آخر على نفس النطاق (نيو هاوس أو غيره). */
-var CACHE = 'tajer-v1';
+var CACHE = 'tajer-v4';
 var MINE = new RegExp('^tajer-v\\d+$');
 var FILES = ['./', './index.html'];
 var NET_TIMEOUT = 3500;
